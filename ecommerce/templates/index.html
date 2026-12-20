@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}Products{% endblock %}
+{% block body %}
+  <h2>Products</h2>
+  <div class="grid">
+    {% for product in products %}
+    <div class="card">
+      <h3>{{ product.name }}</h3>
+      <p class="desc">{{ product.description }}</p>
+      <p class="price">${{ "%.2f"|format(product.price) }}</p>
+      <form action="{{ url_for('cart_add') }}" method="POST" style="display:inline">
+        <input type="hidden" name="product_id" value="{{ product.id }}">
+        <input type="number" name="quantity" value="1" min="1" style="width:4rem">
+        <button type="submit" class="btn">Add to Cart</button>
+      </form>
+      <a href="{{ url_for('product', product_id=product.id) }}" class="btn" style="background:#444">View</a>
+    </div>
+    {% endfor %}
+  </div>
+{% endblock %}

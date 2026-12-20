@@ -1,0 +1,83 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build artifacts & compilers
+dist/
+build/
+.turbo/
+out/
+*.tsbuildinfo
+
+# PlatformIO & Embedded Toolchains
+.pio/
+.pio-core/
+.pioenvs/
+.piolibdeps/
+*.bin
+*.elf
+*.hex
+*.map
+*.o
+*.a
+*.d
+
+# Environment and secrets
+.env
+.env.*.local
+.secrets/
+firmware/include/config.local.h
+*.pem
+*.key
+*.jks
+*.keystore
+keystore.properties
+
+# IDE and System files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Local temporary files
+.tmp/
+firmware/test/build/
+*.exe
+
+# Local Python/runtime/build artifacts
+.venv/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+*.obj
+storage/
+
+
+# Cloned upstream Hermes Agent harness
+vendor/hermes-agent/
+
+# Phase-2 submission and private runtime settings
+.env.*
+!.env.example
+config.h
+agentic-mode/.hermes_blank/
+venv/
+models/
+submission/
+.coverage*
+htmlcov/
+*.zip
+*.mp4
+*.mov
+*.wav
+*.apk
+.gradle/
+local.properties
+
+# Superseded Phase-1 artifact and local Windows redirection file
+/Lobo_AI_Desktop_Pet_Robot_Proof_of_Work.pdf
+/nul
