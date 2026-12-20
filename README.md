@@ -82,7 +82,7 @@ The wider TypeScript workspace uses Node and the pnpm version in `package.json`.
 | `LOBO_ALLOW_LAN_UI_WS`, `LOBO_ALLOW_UI_2FA` | UI WebSocket LAN origin and optional simulator confirmation controls. |
 | `PETBOT_ALLOW_UNVERIFIED_2FA`, `PETBOT_REQUIRE_UI_HMAC` | Legacy simulator/UI authentication controls. |
 | `HERMES_HOME_DIR`, `LOBO_FULL_DESKTOP_TOOLS`, `LOBO_CHROME_CDP_PROFILE` | Hermes state directory, desktop tool profile and optional Chrome profile. |
-| `LOBO_AUDIT_LOG_PATH`, `LOBO_INDIC_CLOUD_STT`, `LOBO_DISCOVER` | Audit output location, Indic recognition option and discovery toggle for launch tools. |
+| `LOBO_AUDIT_LOG_PATH`, `LOBO_INDIC_CLOUD_STT` | Audit output location and optional cloud-assisted Indic recognition. |
 | `BRAIN_WS_URL`, `LOBO_ENABLE_AUTOSTART` | Dynamic Island BrainBus URL and Windows autostart preference. |
 | `HF_HOME`, `HF_HUB_OFFLINE` | Model cache location and offline mode for Hugging Face assets. |
 | `PYTHON_BIN`, `LOBO_PYTHON` | Python executable for setup and optional already-provisioned interpreter used by the scripts. |
